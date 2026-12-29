@@ -1,0 +1,10 @@
+name: persona-juliette
+id: 8 # its number in IVX's ledger (manifests/addresses.yaml)
+avatar: avatar.webp
+targets: [ivx]
+description: "Juliette stands in for Nina: bright, quick, a planner. MODEL 03, #slopcore, AI-generated; face free to use with credit (slopcore.fun); wake word CC BY-NC-SA 4.0"
+title: Juliette
+version: 0.1.1
+kind: persona
+category: persons
+provides: {persona: juliette}

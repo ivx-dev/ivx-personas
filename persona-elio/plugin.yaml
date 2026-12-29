@@ -1,0 +1,10 @@
+name: persona-elio
+id: 7 # its number in IVX's ledger (manifests/addresses.yaml)
+avatar: avatar.webp
+targets: [ivx]
+description: "Elio stands in for Nina: unhurried and gently teasing. MODEL 07, #slopcore, AI-generated; face free to use with credit (slopcore.fun); wake word CC BY-NC-SA 4.0"
+title: Elio
+version: 0.2.2
+kind: persona
+category: persons
+provides: {persona: elio}

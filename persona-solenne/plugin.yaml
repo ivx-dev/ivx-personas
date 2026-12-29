@@ -1,0 +1,10 @@
+name: persona-solenne
+id: 10 # its number in IVX's ledger (manifests/addresses.yaml)
+avatar: avatar.webp
+targets: [ivx]
+description: "Solenne stands in for Nina: a soft and exact listener. solenne.gallery, AI-generated; face CC0 1.0; wake word CC BY-NC-SA 4.0"
+title: Solenne
+version: 0.1.1
+kind: persona
+category: persons
+provides: {persona: solenne}

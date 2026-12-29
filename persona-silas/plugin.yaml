@@ -1,0 +1,10 @@
+name: persona-silas
+id: 9 # its number in IVX's ledger (manifests/addresses.yaml)
+avatar: avatar.webp
+targets: [ivx]
+description: "Silas stands in for Nina: few words, a calm lookout. MODEL 02, #slopcore, AI-generated; face free to use with credit (slopcore.fun); wake word CC BY-NC-SA 4.0"
+title: Silas
+version: 0.1.1
+kind: persona
+category: persons
+provides: {persona: silas}

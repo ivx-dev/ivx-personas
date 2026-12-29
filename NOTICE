@@ -1,0 +1,12 @@
+ivx-personas: who can stand in for Nina, IVX's voice companion, in a car.
+
+What is written here (the characters' words, the moods, the manifests, the scripts) is under the Apache License 2.0 (LICENSE). The rest is not:
+
+persona-solenne/face*, avatar.webp   Solenne, solenne.gallery, by John Irvine: CC0 1.0 (licences/CC0-1.0.txt)
+persona-elio, -juliette, -silas, -teodor: face*, avatar.webp
+                                     the characters MODEL 07, 03, 02 and 10 of slopcore.fun, #slopcore, on the site's own terms
+                                     (licences/slopcore-terms.txt); it names no licence
+persona-*/wake/*.onnx                trained with openWakeWord's feature files: CC BY-NC-SA 4.0 on the strict reading,
+                                     https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+All of them are AI-generated fictional characters, not real people. Each folder's CREDIT.md has the source and the terms in full.
