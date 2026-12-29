@@ -10,8 +10,8 @@ on:
 permissions:
   contents: write
 env:
-  NINA_CAR_COMMIT: "0000000000000000000000000000000000000000"   # the first main with core/cmd/nina-car-persona-pack -check: set it before the first tag
-  IVX_HMI_COMMIT: "0000000000000000000000000000000000000000"    # the first main whose market/release.py knows --machine any
+  NINA_CAR_COMMIT: "8d2ea2d3571283a4bdb0acb87222286ef1543d71"   # its core/cmd/nina-car-persona-pack checks the folder
+  IVX_HMI_COMMIT: "b46b4e4ff57ad01183fa0fe205ad98c5e78bd334"    # its market/release.py packs
   # mender-artifact is out of ivx-dev/ivx-sdk's emulator SDK, as for every other plugin
   IVX_SDK_TAG: lock-5c74e3363155
   IVX_SDK: agl-glibc-x86_64-ivx-sdk-corei7-64-qemux86-64-toolchain-22.0.1.sh
