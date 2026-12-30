@@ -1,6 +1,6 @@
 # ivx-personas
 
-Who can stand in for Nina in the car, each a plugin of its own that a person installs from IVX's marketplace: another face, voice and
+Who can stand in for Nina in the car, each a plugin of its own that a person installs from the car's Settings: another face, voice and
 character, and a name that wakes it. Nina's rules and everything she may do stay hers. A package is files alone and fits every car.
 
 | Folder | Id | Who | Face | Wake word |
@@ -21,8 +21,19 @@ character, and a name that wakes it. Nina's rules and everything she may do stay
    The packer writes the car's folder, with the id and the small picture; that is what is kept here:
    `go run ./cmd/nina-car-persona-pack ID SRC /path/to/ivx-personas/persona-NAME` (in nina-car's `core/`).
 3. Its row above, its lines in `NOTICE`. Never a real person's face, name or voice.
-4. The tag `persona-NAME-vX.Y.Z`, the version of its `plugin.yaml`: `release.yml` checks it, packs it and makes the GitHub release.
-5. The listing's owner signs the package and lists it (ivx-hmi `market/README.md`). No car needs new software for it.
+4. Commit it to `main`. No car needs new software for it.
 
-A change of a person is a higher `version` and its tag. By hand, with nina-car and ivx-hmi beside this folder:
-`packaging/package.sh persona-elio ../nina-car ../ivx-hmi OUT`.
+A change of a person is a higher `version` in its `plugin.yaml`.
+
+## A package
+
+This repository holds the source. A fleet packs a person itself and publishes the package to its own depot, the store on its ground
+station from which its cars take plugins: [theia-depot, `docs/depot.md`](https://github.com/perotheia/theia-depot/blob/main/docs/depot.md).
+
+With nina-car and ivx-hmi beside this folder:
+
+```sh
+packaging/package.sh persona-elio ../nina-car ../ivx-hmi OUT
+```
+
+It checks the folder and packs it, for every machine. What comes out is not signed: the fleet's release key signs it when it is published.

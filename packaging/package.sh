@@ -1,7 +1,7 @@
 #!/bin/sh
-# One person's package, checked and packed: what .github/workflows/release.yml runs, and the same by hand.
+# One person's package, checked and packed:
 #   packaging/package.sh persona-NAME NINA-CAR IVX-HMI OUT
-# Needs go, rpmbuild, python3 with yaml, and mender-artifact (or MENDER_ARTIFACT=its path). Unsigned: the listing that a car believes is made and signed apart.
+# Needs go, rpmbuild, python3 with yaml, and mender-artifact (or MENDER_ARTIFACT=its path). Unsigned: the fleet's release key signs it when it is published to the depot.
 set -eu
 umask 022   # a folder that a group may write is refused by the car
 top=$(cd "$(dirname "$0")/.." && pwd)
