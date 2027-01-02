@@ -10,7 +10,7 @@ Name:      ivx-plugin-%{plugin}
 Version:   %{version}
 Release:   r0
 Summary:   Somebody who can stand in for Nina: %{plugin}
-License:   Apache-2.0 AND LicenseRef-see-CREDIT.md
+License:   Apache-2.0 AND CC-BY-NC-SA-4.0 AND LicenseRef-see-CREDIT.md
 BuildArch: noarch
 # It asks for nothing: a car whose Nina does not know it leaves it out.
 AutoReqProv: no

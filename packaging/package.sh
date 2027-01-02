@@ -17,6 +17,15 @@ mkdir -p "$stage"
 cp -r "$top/$plugin" "$stage/"
 find "$stage" -type d -exec chmod 0755 {} +
 find "$stage" -type f ! -perm /111 -exec chmod 0644 {} +
+# The package's licences and notices go into CREDIT.md: her core refuses a person's package with a file that it does not
+# know, and this one it knows. CC0's text goes where NOTICE names it for this person.
+{
+    printf '\n## This package\n\n'
+    cat "$top/NOTICE"
+    ! grep -q "^$plugin/.*CC0" "$top/NOTICE" || { printf '\n## CC0 1.0\n\n'; cat "$top/licences/CC0-1.0.txt"; }
+    printf '\n## Apache License 2.0\n\n'
+    cat "$top/LICENSE"
+} >> "$stage/$plugin/CREDIT.md"
 (cd "$car/core" && GOWORK=off go run ./cmd/nina-car-persona-pack -check "$stage/$plugin")
 version=$(sed -n 's/^version: *//p' "$stage/$plugin/plugin.yaml")
 rpmbuild -bb "$top/packaging/persona.spec" --target noarch --define "_topdir $work/rpm" --define "stage $work/stage" \
